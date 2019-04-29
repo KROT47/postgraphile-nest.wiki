@@ -2,7 +2,7 @@
 
 This decorator doesn't specifically create a PostGraphile plugin, but is simply assists in creating one. When attempting to modify a type in the PostGraphile schema, `SchemaType` will assist in specifying which Graphql Type you are trying to manipulate.
 
-## Parameters
+## Decorator Parameters
 Decorator takes a single parameter of type `SchemaTypeOptions`
 ```typescript
 interface SchemaTypeOptions {
