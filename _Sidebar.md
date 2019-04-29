@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/alex-ald/postgraphile-nest/wiki)
 * [Module Options](https://github.com/alex-ald/postgraphile-nest/wiki/Module-Options)
 * Decorators
   * [Schema Type](https://github.com/alex-ald/postgraphile-nest/wiki/Schema-Type)
