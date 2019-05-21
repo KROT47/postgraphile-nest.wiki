@@ -26,3 +26,18 @@ export class UserType {
   }
 }
 ```
+
+### With Service
+
+```typescript
+@SchemaType({ typeName: 'User'})
+export class UserType {
+
+  public constructor(private configService: ConfigurationService) {}
+
+  @ChangeNullability({ fieldName: 'email'})
+  public emailNullability() {
+    return this.configService.get('isEmailNullable');
+  }
+}
+```
